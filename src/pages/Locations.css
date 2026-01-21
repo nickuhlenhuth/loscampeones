@@ -1,0 +1,197 @@
+.locations-hero {
+  padding: var(--spacing-16) 0;
+  background-color: var(--color-gray-900);
+  text-align: center;
+}
+
+.locations-hero h1 {
+  font-size: var(--font-size-4xl);
+  font-weight: 700;
+  color: var(--color-white);
+  margin-bottom: var(--spacing-4);
+}
+
+@media (min-width: 768px) {
+  .locations-hero h1 {
+    font-size: var(--font-size-5xl);
+  }
+}
+
+.locations-hero p {
+  font-size: var(--font-size-lg);
+  color: var(--color-gray-300);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.locations-list {
+  background-color: var(--color-white);
+}
+
+.location-row {
+  display: grid;
+  gap: var(--spacing-8);
+  align-items: center;
+  padding: var(--spacing-8) 0;
+  border-bottom: 1px solid var(--color-gray-200);
+}
+
+.location-row:last-child {
+  border-bottom: none;
+}
+
+@media (min-width: 1024px) {
+  .location-row {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-12);
+    padding: var(--spacing-12) 0;
+  }
+
+  .location-row.reverse {
+    direction: rtl;
+  }
+
+  .location-row.reverse > * {
+    direction: ltr;
+  }
+}
+
+.location-image {
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+}
+
+.location-image img {
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+}
+
+.location-info h2 {
+  font-size: var(--font-size-3xl);
+  font-weight: 700;
+  color: var(--color-gray-900);
+  margin-bottom: var(--spacing-4);
+}
+
+.location-address {
+  display: flex;
+  gap: var(--spacing-3);
+  margin-bottom: var(--spacing-4);
+}
+
+.location-address svg {
+  flex-shrink: 0;
+  color: var(--color-primary);
+  margin-top: 2px;
+}
+
+.location-address p {
+  font-size: var(--font-size-base);
+  color: var(--color-gray-600);
+  line-height: 1.5;
+}
+
+.location-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-6);
+  margin-bottom: var(--spacing-6);
+}
+
+.location-detail {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  font-size: var(--font-size-sm);
+  color: var(--color-gray-600);
+}
+
+.location-detail svg {
+  color: var(--color-gray-400);
+}
+
+.location-features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-2);
+  margin-bottom: var(--spacing-6);
+}
+
+.location-features li {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  font-size: var(--font-size-sm);
+  color: var(--color-gray-700);
+}
+
+.location-features svg {
+  flex-shrink: 0;
+  color: var(--color-primary);
+}
+
+.location-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-3);
+}
+
+.locations-hours {
+  background-color: var(--color-gray-50);
+}
+
+.hours-card {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: var(--spacing-8);
+  background-color: var(--color-white);
+  border-radius: var(--radius-xl);
+  text-align: center;
+  box-shadow: var(--shadow-md);
+}
+
+.hours-card h2 {
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  color: var(--color-gray-900);
+  margin-bottom: var(--spacing-2);
+}
+
+.hours-note {
+  font-size: var(--font-size-sm);
+  color: var(--color-primary);
+  font-weight: 500;
+  margin-bottom: var(--spacing-6);
+}
+
+.hours-grid {
+  display: grid;
+  gap: var(--spacing-4);
+}
+
+@media (min-width: 640px) {
+  .hours-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.hours-item {
+  padding: var(--spacing-4);
+  background-color: var(--color-gray-50);
+  border-radius: var(--radius-lg);
+}
+
+.hours-label {
+  display: block;
+  font-size: var(--font-size-sm);
+  color: var(--color-gray-500);
+  margin-bottom: var(--spacing-1);
+}
+
+.hours-value {
+  display: block;
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+  color: var(--color-gray-900);
+}

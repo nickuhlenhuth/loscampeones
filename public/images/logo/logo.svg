@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" width="200" height="48">
+  <rect x="2" y="8" width="32" height="32" rx="4" fill="#B91C1C"/>
+  <text x="6" y="32" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="white">LC</text>
+  <text x="42" y="32" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="#0A0A0A">Los Campeones</text>
+</svg>

@@ -1,0 +1,143 @@
+.trainers-hero {
+  padding: var(--spacing-16) 0;
+  background-color: var(--color-gray-900);
+  text-align: center;
+}
+
+.trainers-hero h1 {
+  font-size: var(--font-size-4xl);
+  font-weight: 700;
+  color: var(--color-white);
+  margin-bottom: var(--spacing-4);
+}
+
+@media (min-width: 768px) {
+  .trainers-hero h1 {
+    font-size: var(--font-size-5xl);
+  }
+}
+
+.trainers-hero p {
+  font-size: var(--font-size-lg);
+  color: var(--color-gray-300);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.trainers-locations {
+  background-color: var(--color-gray-50);
+  padding: var(--spacing-12) 0;
+}
+
+.locations-cards {
+  display: grid;
+  gap: var(--spacing-4);
+}
+
+@media (min-width: 768px) {
+  .locations-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.location-trainer-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--spacing-8);
+  background-color: var(--color-white);
+  border-radius: var(--radius-xl);
+  text-align: center;
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.location-trainer-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.location-trainer-card h3 {
+  font-size: var(--font-size-xl);
+  font-weight: 600;
+  color: var(--color-gray-900);
+  margin-bottom: var(--spacing-2);
+}
+
+.location-trainer-card p {
+  font-size: var(--font-size-base);
+  color: var(--color-gray-600);
+  margin-bottom: var(--spacing-4);
+}
+
+.view-link {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-1);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--color-primary);
+}
+
+.trainers-featured {
+  background-color: var(--color-white);
+}
+
+.trainers-grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: var(--spacing-6);
+}
+
+@media (min-width: 640px) {
+  .trainers-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .trainers-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.trainers-info {
+  background-color: var(--color-gray-50);
+}
+
+.info-content {
+  display: grid;
+  gap: var(--spacing-8);
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .info-content {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-12);
+  }
+}
+
+.info-text h2 {
+  font-size: var(--font-size-3xl);
+  font-weight: 700;
+  color: var(--color-gray-900);
+  margin-bottom: var(--spacing-4);
+}
+
+.info-text p {
+  font-size: var(--font-size-base);
+  color: var(--color-gray-600);
+  line-height: 1.7;
+  margin-bottom: var(--spacing-4);
+}
+
+.info-image {
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+}
+
+.info-image img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+}

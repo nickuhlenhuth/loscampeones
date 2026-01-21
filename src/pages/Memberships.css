@@ -1,0 +1,184 @@
+.memberships-hero {
+  padding: var(--spacing-16) 0;
+  background-color: var(--color-gray-900);
+  text-align: center;
+}
+
+.memberships-hero h1 {
+  font-size: var(--font-size-4xl);
+  font-weight: 700;
+  color: var(--color-white);
+  margin-bottom: var(--spacing-4);
+}
+
+@media (min-width: 768px) {
+  .memberships-hero h1 {
+    font-size: var(--font-size-5xl);
+  }
+}
+
+.memberships-hero p {
+  font-size: var(--font-size-lg);
+  color: var(--color-gray-300);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.memberships-benefits {
+  background-color: var(--color-gray-50);
+  padding: var(--spacing-12) 0;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: var(--spacing-6);
+}
+
+@media (min-width: 640px) {
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .benefits-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.benefit-card {
+  text-align: center;
+  padding: var(--spacing-6);
+  background-color: var(--color-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.benefit-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: var(--spacing-3);
+  color: var(--color-primary);
+  background-color: rgba(185, 28, 28, 0.1);
+  border-radius: var(--radius-lg);
+}
+
+.benefit-card h3 {
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  color: var(--color-gray-900);
+  margin-bottom: var(--spacing-2);
+}
+
+.benefit-card p {
+  font-size: var(--font-size-sm);
+  color: var(--color-gray-600);
+}
+
+.memberships-plans {
+  background-color: var(--color-white);
+}
+
+.memberships-passes {
+  background-color: var(--color-gray-50);
+}
+
+.passes-grid {
+  display: grid;
+  gap: var(--spacing-6);
+}
+
+@media (min-width: 768px) {
+  .passes-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.passes-info {
+  padding: var(--spacing-8);
+  background-color: var(--color-white);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+}
+
+.passes-info h2 {
+  font-size: var(--font-size-2xl);
+  font-weight: 600;
+  color: var(--color-gray-900);
+  margin-bottom: var(--spacing-3);
+}
+
+.passes-info > p {
+  font-size: var(--font-size-base);
+  color: var(--color-gray-600);
+  margin-bottom: var(--spacing-6);
+}
+
+.passes-info ul {
+  margin-bottom: var(--spacing-6);
+}
+
+.passes-info li {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--spacing-3) 0;
+  border-bottom: 1px solid var(--color-gray-200);
+}
+
+.passes-info li:last-child {
+  border-bottom: none;
+}
+
+.pass-name {
+  font-weight: 500;
+  color: var(--color-gray-900);
+}
+
+.pass-price {
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.memberships-faq {
+  background-color: var(--color-white);
+}
+
+.faq-grid {
+  display: grid;
+  gap: var(--spacing-6);
+}
+
+@media (min-width: 768px) {
+  .faq-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .faq-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.faq-item {
+  padding: var(--spacing-6);
+  background-color: var(--color-gray-50);
+  border-radius: var(--radius-lg);
+}
+
+.faq-item h3 {
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  color: var(--color-gray-900);
+  margin-bottom: var(--spacing-2);
+}
+
+.faq-item p {
+  font-size: var(--font-size-sm);
+  color: var(--color-gray-600);
+  line-height: 1.6;
+}

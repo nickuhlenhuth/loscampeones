@@ -1,0 +1,133 @@
+.trainers-not-found {
+  text-align: center;
+  padding: var(--spacing-20) 0;
+}
+
+.trainers-not-found h1 {
+  font-size: var(--font-size-3xl);
+  margin-bottom: var(--spacing-4);
+}
+
+.trainers-not-found p {
+  color: var(--color-gray-600);
+  margin-bottom: var(--spacing-6);
+}
+
+.trainers-location-hero {
+  padding: var(--spacing-16) 0;
+  background-color: var(--color-gray-900);
+  text-align: center;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  font-size: var(--font-size-sm);
+  color: var(--color-gray-400);
+  margin-bottom: var(--spacing-4);
+  transition: color var(--transition-fast);
+}
+
+.back-link:hover {
+  color: var(--color-white);
+}
+
+.trainers-location-hero h1 {
+  font-size: var(--font-size-4xl);
+  font-weight: 700;
+  color: var(--color-white);
+  margin-bottom: var(--spacing-4);
+}
+
+@media (min-width: 768px) {
+  .trainers-location-hero h1 {
+    font-size: var(--font-size-5xl);
+  }
+}
+
+.trainers-location-hero p {
+  font-size: var(--font-size-lg);
+  color: var(--color-gray-300);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.trainers-location-list {
+  background-color: var(--color-white);
+}
+
+.trainers-grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: var(--spacing-6);
+}
+
+@media (min-width: 640px) {
+  .trainers-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .trainers-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1280px) {
+  .trainers-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.no-trainers {
+  text-align: center;
+  padding: var(--spacing-12) 0;
+}
+
+.no-trainers p {
+  font-size: var(--font-size-lg);
+  color: var(--color-gray-600);
+  margin-bottom: var(--spacing-6);
+}
+
+.trainers-location-cta {
+  background-color: var(--color-gray-50);
+}
+
+.cta-card {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: var(--spacing-10);
+  background-color: var(--color-white);
+  border-radius: var(--radius-xl);
+  text-align: center;
+  box-shadow: var(--shadow-md);
+}
+
+.cta-card h2 {
+  font-size: var(--font-size-2xl);
+  font-weight: 600;
+  color: var(--color-gray-900);
+  margin-bottom: var(--spacing-3);
+}
+
+.cta-card p {
+  font-size: var(--font-size-base);
+  color: var(--color-gray-600);
+  margin-bottom: var(--spacing-6);
+}
+
+.cta-actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+}
+
+@media (min-width: 640px) {
+  .cta-actions {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
